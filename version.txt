@@ -1,7 +1,7 @@
 app=eolyth
-code=370
-name=7.41.0
+code=371
+name=7.42.0
 need=304
-zip=web-370.zip
-sha256=edc14aa3d2e59b4449c0072e798641ba8eaa5977b37e514dfc90b97034a59591
+zip=web-371.zip
+sha256=87fa10d92a2e3cc74d12607e50993cc30f304e38465fc85048a2ef9eb8f79e3e
 apk=Eolyth.apk
